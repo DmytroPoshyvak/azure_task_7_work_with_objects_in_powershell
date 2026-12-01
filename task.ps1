@@ -14,3 +14,4 @@ foreach ($file in $files){
         $regions = $regions + $region
     }
 }
+ConvertTo-Json -InputObject @($regions) | Set-Content -Path './result.json'
